@@ -1,12 +1,12 @@
 # Widget-Using-Claude
 Created a To Do Desktop Task Widget with the help of Claude.
-The code is written in Python
+The code is written in Python.
 
 The tasks are prioritized as per deadline.
-I can add, edit, delete a task
-I can add bullet note below a task
-I can change the colors of the background, header bar, and task cards
-When I delete a task, it asks "Are you sure you finished this task before time?", phrase which, at my personal level gives a guilt trip that I did not complete it within the deadline and a sense of accomplishment if I complete in time!
+I can add, edit, delete a task.
+I can add bullet note below a task.
+I can change the colors of the background, header bar, and task cards.
+When I delete a task, it asks "Are you sure you finished this task before time?", phrase which, at my personal level gives a guilt trip that I did not complete it. within the deadline and a sense of accomplishment if I complete in time!
 
 Feeling so good that I am able to code; without much of a coding knowledge.
 
