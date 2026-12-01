@@ -5,7 +5,7 @@ I can add, edit, delete a task
 I can add bullet note below a task
 When I delete a task, it asks "Are you sure you finished this task before time?", phrase which, at my personal level gives a guilt trip that I did not complete it within the deadline and a sense of accomplishment if I complete in time!
 
-RIP To Do
+_RIP MSFT To Do App_
 
 **Hope this helps me finish off my work before time. Fingers Crossed :)**
 
